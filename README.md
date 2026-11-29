@@ -1,4 +1,5 @@
-This repository accompanies the paper *First Experimental Demonstration of Natural Hovering Extremum Seeking*.
+This repository accompanies the paper *First experimental demonstration of natural hovering extremum seeking:
+A new paradigm in flapping flight physics*.
 
 It contains the following materials:
 
